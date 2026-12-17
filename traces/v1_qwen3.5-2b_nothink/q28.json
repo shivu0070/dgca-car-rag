@@ -1,0 +1,84 @@
+{
+ "question": "What does Rule 134A of the Aircraft Rules, 1937 say in full?",
+ "model": "qwen3.5:2b",
+ "think": false,
+ "mode": "hybrid",
+ "k": 5,
+ "retrieved": [
+  {
+   "chunk_id": "S3-C-III:001:0",
+   "doc": "CAR S3 C-III (NSOP)",
+   "version": "Issue III, 9 Aug 2024, Rev 1 (7 Apr 2026)",
+   "status": "final",
+   "section": "1",
+   "page": 1,
+   "rrf": 0.03279,
+   "bm25": 21.472,
+   "dense": 0.7791,
+   "text": "[CAR S3 C-III (NSOP) | Issue III, 9 Aug 2024, Rev 1 (7 Apr 2026) | final | section 1 INTRODUCTION]\n1. INTRODUCTION\nSub-rule (2) of Rule 134A of the Aircraft Rules, 1937 specifies that no air \ntransport service, other than a scheduled air transport service, shall be \noperated by an Indian air transport undertaking unless it holds a Non-\nScheduled Operator\u2019s Permit granted by the Central Government. \nAccordingly, DGCA issues Air Operator Permit to operate non-scheduled \nair transport service in pursuance to Sub-rule 2 of Rule 134A of the Aircraft \nRules, 1937. \n \nThis Civil Aviation Requirement contains the minimum airworthiness, \noperational and other general requirements for grant of Air Operator Permit \nfor non-scheduled passenger air transport services. These requirements \nare complimentary to the requirements of ICAO Annex 6 Part I and Part III, \nas applicable. \n  \nThis CAR is issued under provisions of Rule 133A and 134A of the Aircraft Rules, \n1937."
+  },
+  {
+   "chunk_id": "S3-C-II:001:0",
+   "doc": "CAR S3 C-II (Scheduled)",
+   "version": "Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026)",
+   "status": "final",
+   "section": "1",
+   "page": 1,
+   "rrf": 0.03226,
+   "bm25": 16.329,
+   "dense": 0.7725,
+   "text": "[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section 1 INTRODUCTION]\n1. INTRODUCTION\nSub-rule 1 of Rule 134 of the Aircraft Rules, 1937 specifies that no person \nshall operate any Scheduled Air Transport Service from, to, in, or across India \nexcept with the permission of the central government, granted under and in \naccordance with and subject to the provisions of Schedule XI to the Aircraft \nRules, 1937. Accordingly, DGCA grants an Air Operator Certificate to operate \nScheduled Air Transport Services in pursuance to sub rule (1) of Rule 134 of \nAircraft Rules, 1937. \nThis Civil Aviation Requirement contains the minimum requirements for grant \nof Air Operator Certificate to operate Scheduled Air Transport Services \n(Passenger). These requirements are complimentary to the requirements of \nICAO Annex 6 Part I & Part III, as applicable. \nThis CAR is issued under provisions of Rule 133A of the Aircraft Rules, 1937."
+  },
+  {
+   "chunk_id": "S3-C-IV:001:0",
+   "doc": "CAR S3 C-IV (Cargo)",
+   "version": "26 Aug 1997, Rev 4 (25 Jan 2017)",
+   "status": "final",
+   "section": "1",
+   "page": 1,
+   "rrf": 0.03102,
+   "bm25": 13.429,
+   "dense": 0.7701,
+   "text": "[CAR S3 C-IV (Cargo) | 26 Aug 1997, Rev 4 (25 Jan 2017) | final | section 1 INTRODUCTION]\n1.     INTRODUCTION \n \nPart  XIII of the Aircraft Rules, 1937 lays down the rules for operation of  Air  Transport \nServices.  This Civil Aviation Requirement is issued under the provisions of  Rule  133A   \nof  the Aircraft Rules 1937 to lay down the detailed minimum requirements for the  grant  \nof permit and operation of Air Transport Cargo Services."
+  },
+  {
+   "chunk_id": "S3-C-II:010:0",
+   "doc": "CAR S3 C-II (Scheduled)",
+   "version": "Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026)",
+   "status": "final",
+   "section": "10",
+   "page": 8,
+   "rrf": 0.02941,
+   "bm25": 12.665,
+   "dense": 0.6777,
+   "text": "[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section 10 DOCUMENTATION (paras 10.1-10.11)]\n10. DOCUMENTATION \n10.1. The operator shall ensure that the Continuing Airworthiness Management \nExposition (CAME), Maintenance programme requirements, maintenance \nrecord-keeping, modification and repair data approval requirements, AMO \nand maintenance release requirements specified in the Aircraft Rules, 1937 \nand Civil Aviation requirements are compiled, and the aircraft remains in a \nsafe condition throughout the operational life of the aircraft and continues to \nconform to the approved design data. \n10.2. The operator shall ensure availability of all necessary operational documents \nSECTION 3 AIR TRANSPORT \n19th APRIL 2022 \n \n \nand publications for reference by its personnel. \n \n10.3. The operator shall establish an effective Flight Safety Documentation System \nfor use and guidance of its personnel. \n10.4. The operator shall have a Flight Safety Manual laying down his policies and \nprocedures for ensuring safety of operations, emergency response, \ninvestigation of occurrences, implementation of safety recommendations, \naccident/incident \nprevention \nprogrammes \nand \nsafety \nenhancement \nmeasures. Proactive safety measures should be adopted to the maximum \nextent. \n10.5. The operator shall establish Safety Management System as per CAR Section \n1 Series C Part I. \n10.6. The operator shall have adequate setup for crew scheduling and also have \na computerised system to maintain their flying record and monitor compliance \nof Flight Duty Time Limitation (FDTL), currency of licenses, medical and \nproficiency checks, and refresher courses done/due etc. \n10.7. An operator shall have a Ground Handling Procedures Manual which \nexplains in sufficient details verifying that the lines of responsibilities are clearly \ndefined for Ground Handling functions and associated with the following when \napplicable both at Home Base and proposed destinations of operations, \n \na. Ramp Operations \nb. Passenger Services \nc. Baggage Services \nd. Cabin Services \ne. Weight & Balance Control \nf. Ground Support Equipment \ng. Fuel Services \nNote: Guidance on preparation of Ground Handling Procedures Manual is given \nin Air Transport Circular 1/2022. \n10.8. Ground Handling Procedure Manual shall also contain; ground handling \ntraining \nrequirements, \nsubcontracting \npolicies, \nhandling processes, \nprocedures and practices for all ground handling operations. \n10.9. Ground Handling Procedure Manual shall include procedures for informing \npassengers as to the types of goods which they are forbidden from \ntransporting aboard an aircraft as provided in the ICAO Technical Instructions \n(DOC 9284). \n10.10. All operators of passenger aircraft shall provide passenger safety \ninformation briefing card at every passenger seat location. \n10.11. The Operator shall submit the description of aircraft livery. The livery shall \nbe in accordance with Sub Rule (2) of Rule 37A of the Aircraft Rules, 1937. \n \nSECTION 3 AIR TRANSPORT \n19th APRIL 2022"
+  },
+  {
+   "chunk_id": "S1-C-I:002:0",
+   "doc": "CAR S1 C-I (SMS)",
+   "version": "Issue III, 24 Mar 2022",
+   "status": "final",
+   "section": "2",
+   "page": 1,
+   "rrf": 0.02921,
+   "bm25": 16.06,
+   "dense": 0.6686,
+   "text": "[CAR S1 C-I (SMS) | Issue III, 24 Mar 2022 | final | section 2 APPLICABILITY (paras 2.1-2.1)]\n2. APPLICABILITY\n \n2.1 The provisions of this CAR are applicable to an applicant for, or a holder of, one\nof the following approvals/permits/licence: \n \ni) \nScheduled or Non-Scheduled Operator\u2019s Permit issued under rule 134 or \n134A. \nii) \nConducting operations of large or turbojet aeroplanes for general aviation. \niii) \nEngaged in the operation of an aerodrome licensed under rule 78. \niv) \nEngaged in the type design of aircraft, engines or propellers approved \nunder rule 133B. \n \n \n2 \n \nv) \nEngaged in manufacture of aircraft, engines or propellers approved under \nrule 133B. \nvi) \nMaintenance organization approved under rule 133B and engaged in the \nmaintenance of aeroplanes or helicopters. \nvii) \nTraining organization approved under rule 41B. \nviii) \nAn air traffic service provider."
+  }
+ ],
+ "prompt": "--- Excerpt 1 ---\n[CAR S3 C-III (NSOP) | Issue III, 9 Aug 2024, Rev 1 (7 Apr 2026) | final | section 1 INTRODUCTION]\n1. INTRODUCTION\nSub-rule (2) of Rule 134A of the Aircraft Rules, 1937 specifies that no air \ntransport service, other than a scheduled air transport service, shall be \noperated by an Indian air transport undertaking unless it holds a Non-\nScheduled Operator\u2019s Permit granted by the Central Government. \nAccordingly, DGCA issues Air Operator Permit to operate non-scheduled \nair transport service in pursuance to Sub-rule 2 of Rule 134A of the Aircraft \nRules, 1937. \n \nThis Civil Aviation Requirement contains the minimum airworthiness, \noperational and other general requirements for grant of Air Operator Permit \nfor non-scheduled passenger air transport services. These requirements \nare complimentary to the requirements of ICAO Annex 6 Part I and Part III, \nas applicable. \n  \nThis CAR is issued under provisions of Rule 133A and 134A of the Aircraft Rules, \n1937.\n\n--- Excerpt 2 ---\n[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section 1 INTRODUCTION]\n1. INTRODUCTION\nSub-rule 1 of Rule 134 of the Aircraft Rules, 1937 specifies that no person \nshall operate any Scheduled Air Transport Service from, to, in, or across India \nexcept with the permission of the central government, granted under and in \naccordance with and subject to the provisions of Schedule XI to the Aircraft \nRules, 1937. Accordingly, DGCA grants an Air Operator Certificate to operate \nScheduled Air Transport Services in pursuance to sub rule (1) of Rule 134 of \nAircraft Rules, 1937. \nThis Civil Aviation Requirement contains the minimum requirements for grant \nof Air Operator Certificate to operate Scheduled Air Transport Services \n(Passenger). These requirements are complimentary to the requirements of \nICAO Annex 6 Part I & Part III, as applicable. \nThis CAR is issued under provisions of Rule 133A of the Aircraft Rules, 1937.\n\n--- Excerpt 3 ---\n[CAR S3 C-IV (Cargo) | 26 Aug 1997, Rev 4 (25 Jan 2017) | final | section 1 INTRODUCTION]\n1.     INTRODUCTION \n \nPart  XIII of the Aircraft Rules, 1937 lays down the rules for operation of  Air  Transport \nServices.  This Civil Aviation Requirement is issued under the provisions of  Rule  133A   \nof  the Aircraft Rules 1937 to lay down the detailed minimum requirements for the  grant  \nof permit and operation of Air Transport Cargo Services.\n\n--- Excerpt 4 ---\n[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section 10 DOCUMENTATION (paras 10.1-10.11)]\n10. DOCUMENTATION \n10.1. The operator shall ensure that the Continuing Airworthiness Management \nExposition (CAME), Maintenance programme requirements, maintenance \nrecord-keeping, modification and repair data approval requirements, AMO \nand maintenance release requirements specified in the Aircraft Rules, 1937 \nand Civil Aviation requirements are compiled, and the aircraft remains in a \nsafe condition throughout the operational life of the aircraft and continues to \nconform to the approved design data. \n10.2. The operator shall ensure availability of all necessary operational documents \nSECTION 3 AIR TRANSPORT \n19th APRIL 2022 \n \n \nand publications for reference by its personnel. \n \n10.3. The operator shall establish an effective Flight Safety Documentation System \nfor use and guidance of its personnel. \n10.4. The operator shall have a Flight Safety Manual laying down his policies and \nprocedures for ensuring safety of operations, emergency response, \ninvestigation of occurrences, implementation of safety recommendations, \naccident/incident \nprevention \nprogrammes \nand \nsafety \nenhancement \nmeasures. Proactive safety measures should be adopted to the maximum \nextent. \n10.5. The operator shall establish Safety Management System as per CAR Section \n1 Series C Part I. \n10.6. The operator shall have adequate setup for crew scheduling and also have \na computerised system to maintain their flying record and monitor compliance \nof Flight Duty Time Limitation (FDTL), currency of licenses, medical and \nproficiency checks, and refresher courses done/due etc. \n10.7. An operator shall have a Ground Handling Procedures Manual which \nexplains in sufficient details verifying that the lines of responsibilities are clearly \ndefined for Ground Handling functions and associated with the following when \napplicable both at Home Base and proposed destinations of operations, \n \na. Ramp Operations \nb. Passenger Services \nc. Baggage Services \nd. Cabin Services \ne. Weight & Balance Control \nf. Ground Support Equipment \ng. Fuel Services \nNote: Guidance on preparation of Ground Handling Procedures Manual is given \nin Air Transport Circular 1/2022. \n10.8. Ground Handling Procedure Manual shall also contain; ground handling \ntraining \nrequirements, \nsubcontracting \npolicies, \nhandling processes, \nprocedures and practices for all ground handling operations. \n10.9. Ground Handling Procedure Manual shall include procedures for informing \npassengers as to the types of goods which they are forbidden from \ntransporting aboard an aircraft as provided in the ICAO Technical Instructions \n(DOC 9284). \n10.10. All operators of passenger aircraft shall provide passenger safety \ninformation briefing card at every passenger seat location. \n10.11. The Operator shall submit the description of aircraft livery. The livery shall \nbe in accordance with Sub Rule (2) of Rule 37A of the Aircraft Rules, 1937. \n \nSECTION 3 AIR TRANSPORT \n19th APRIL 2022\n\n--- Excerpt 5 ---\n[CAR S1 C-I (SMS) | Issue III, 24 Mar 2022 | final | section 2 APPLICABILITY (paras 2.1-2.1)]\n2. APPLICABILITY\n \n2.1 The provisions of this CAR are applicable to an applicant for, or a holder of, one\nof the following approvals/permits/licence: \n \ni) \nScheduled or Non-Scheduled Operator\u2019s Permit issued under rule 134 or \n134A. \nii) \nConducting operations of large or turbojet aeroplanes for general aviation. \niii) \nEngaged in the operation of an aerodrome licensed under rule 78. \niv) \nEngaged in the type design of aircraft, engines or propellers approved \nunder rule 133B. \n \n \n2 \n \nv) \nEngaged in manufacture of aircraft, engines or propellers approved under \nrule 133B. \nvi) \nMaintenance organization approved under rule 133B and engaged in the \nmaintenance of aeroplanes or helicopters. \nvii) \nTraining organization approved under rule 41B. \nviii) \nAn air traffic service provider.\n\n--- Question ---\nWhat does Rule 134A of the Aircraft Rules, 1937 say in full?\n\nAnswer:",
+ "answer": "Based on Excerpt 1, Sub-rule (2) of Rule 134A of the Aircraft Rules, 1937 specifies that no air transport service, other than a scheduled air transport service, shall be operated by an Indian air transport undertaking unless it holds a Non-Scheduled Operator's Permit granted by the Central Government.\n\nAccordingly, DGCA issues Air Operator Permit to operate non-scheduled air transport service in pursuance to Sub-rule 2 of Rule 134A of the Aircraft Rules, 1937. This Civil Aviation Requirement contains the minimum airworthiness, operational and other general requirements for grant of Air Operator Permit for non-scheduled passenger air transport services. These requirements are complimentary to the requirements of ICAO Annex 6 Part I and Part III, as applicable.\n\nThis CAR is issued under provisions of Rule 133A and 134A of the Aircraft Rules, 1937.",
+ "abstained": false,
+ "gen_latency_s": 14.02,
+ "thinking": null,
+ "gen_meta": {
+  "done_reason": "stop",
+  "prompt_eval_count": 1796,
+  "eval_count": 200
+ },
+ "total_latency_s": 18.2,
+ "id": "q28",
+ "expected": null,
+ "not_found": true,
+ "retrieval_hit": null
+}

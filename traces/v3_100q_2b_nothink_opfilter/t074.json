@@ -1,0 +1,90 @@
+{
+ "question": "What does para 7.2 of CAR Section 3 Series C Part II say?",
+ "model": "qwen3.5:2b",
+ "think": false,
+ "mode": "hybrid",
+ "k": 5,
+ "op_filter": true,
+ "retrieved": [
+  {
+   "chunk_id": "S3-C-II:008:1",
+   "doc": "CAR S3 C-II (Scheduled)",
+   "version": "Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026)",
+   "status": "final",
+   "section": "8",
+   "page": 6,
+   "rrf": 0.02967,
+   "bm25": 8.139,
+   "dense": 0.7208,
+   "text": "[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section 8 ORGANIZATION AND PERSONNEL (paras 8.10-8.11)]\n8.10. The applicant shall have technical personnel to oversee the Continued\nAirworthiness and Maintenance including contractual maintenance, as required \nunder CAR M. \nNote: - DGCA may allow, with the approval of the competent authority, a \nfew appropriately qualified and licensed foreign engineers to carry out and \ncertify maintenance work of Indian registered aircraft for a limited period to \nenable engineers of the operator to acquire necessary maintenance \nexperience for acquiring the type endorsement. \nSECTION 3 AIR TRANSPORT \n19th APRIL 2022 \n \n \n \n8.11. The operator shall ensure that both operational and ground staff dealing\nwith passengers, baggage, and cargo undergo initial and recurrent Dangerous \nGoods training programme in accordance with CAR Section 11 Series C Part \nI."
+  },
+  {
+   "chunk_id": "S3-C-II:009:0",
+   "doc": "CAR S3 C-II (Scheduled)",
+   "version": "Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026)",
+   "status": "final",
+   "section": "9",
+   "page": 8,
+   "rrf": 0.02939,
+   "bm25": 7.821,
+   "dense": 0.7285,
+   "text": "[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section 9 FACILITIES (paras 9.1-9.7)]\n9. FACILITIES\n9.1. The operator shall have an approved main operational base which may be \nsupported by sub-bases commensurate with scale of operations. The main \nbase shall have appropriate mechanism to supervise and monitor the entire \noperations. \n9.2. The operator shall have adequate arrangement for ground handling, \npreparation of load and trim sheet, flight dispatch and passenger/cargo \nhandling. The staff should have undergone the training and checks as specified \nby DGCA. The requirements specified in this regard as per applicable CARs \nunder Section 8 (Aircraft Operations) shall be followed. Further, the operator \nshall also maintain any other such facilities that may be required as per \napplicable CARs under Section 8. \n9.3. The operator shall have appropriate arrangements for ensuring Continuing \nAirworthiness as per requirements contained in CAR-M, as well as \nmaintenance arrangements in consonance with the requirements contained in \nCAR 145. \n9.4. The operator shall have facilities for conducting breath-analyzer examination \nof its aviation personnel as specified in CAR Section 5 Series F Part III. \n9.5. The operator shall have suitable arrangements for examination of its aviation \npersonnel for consumption of psychoactive substances as specified in CAR \nSection 5 Series F Part V. \n9.6. The operator shall have approved arrangements/ facilities and manpower \nfor imparting training (including refresher training) to their flight crew, cabin \ncrew, flight dispatchers and other operational staff. \n9.7. The operator shall implement flight data analysis program as per requirements \nlaid down in DGCA CAR Section 5 Series F Part II ."
+  },
+  {
+   "chunk_id": "S3-C-II:016:0",
+   "doc": "CAR S3 C-II (Scheduled)",
+   "version": "Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026)",
+   "status": "final",
+   "section": "16",
+   "page": 13,
+   "rrf": 0.02739,
+   "bm25": 10.524,
+   "dense": 0.694,
+   "text": "[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section 16 AMENDMENTS TO AIR OPERATOR CERTIFICATE (paras 16.1-16.5)]\n16. AMENDMENTS TO AIR OPERATOR CERTIFICATE \n16.1. Addition of same type of Aircraft\n16.1.1 The operator shall ensure the compliance of paid-up capital requirements \ncommensurate to the type and number of aircraft as laid down in para 3.2 of \nthis CAR. \n16.1.2 The request for addition of same type of aircraft shall be submitted along with \nfollowing documents: \ni. \nDuly filled Appendix M of CAP3100, \nii. \nCopy of valid C of R, C of A, ARC, Noise, Weight Schedule. \n \niii. \nInsurance coverage for Aircraft, Passengers & Cargo, Third Party \nliabilities, Crew members. \niv. \nRequisite supporting documents along with approvals for the \nOperations Specifications proposed to be endorsed for the aircraft. \nv. \nAny other document which may be required by DGCA. \n16.2. Addition of new type of Aircraft\nThe operator shall submit a formal application with dully filled Appendices \nA/B/C of CAP3100, along with updated manuals for the purpose of certification \nfor the new type of aircraft as per Air Operator Certification Manual. \n16.3. Foreign Registered Aircraft on Dry/Wet/Damp Lease\n16.3.1 An operator may operate a civil aircraft which is leased to it without crew\nand is registered in a country which is a party to the Convention on \nInternational Civil Aviation and meets the requirements specified in CAR \nSection 3 Series C Part XIII. \n16.3.2 An operator may also operate foreign aircraft on wet/damp lease from\na foreign operator subject to compliance of requirements specified in CAR \nSection 3 Series C Part I. \n \nSECTION 3 AIR TRANSPORT \n19th APRIL 2022 \n \n \n16.4. Removal of Aircraft from AOC\n16.4.1. The operator shall ensure that the aircraft which have been deregistered \nare removed from the AOC. Request for removal of any aircraft from the \nAOC shall be submitted along with the copy of certificate of de-registration \nin respect of the aircraft. \n16.4.2. Any of the aircraft endorsed on the AOC which has not been utilized for \nscheduled operations for a period of one year, or is likely to be grounded \nfor a period beyond one year shall be removed from the AOC, unless a \npermission has been obtained from DGCA to retain any such aircraft on \nthe AOC. However, the operator shall remain responsible for regulatory \ncompliances in respect of such aircraft as long as the aircraft is not de-\nregistered. The aircraft so removed can be added back to the AOC after \ncomplying the applicable requirements for addition of aircraft. \n16.4.3. DGCA may also remove any such aircraft from the AOC, where the aircraft \nhas not been utilized for scheduled operations for a period of one year, or \nit is reasonably expected that the aircraft is likely to remain grounded for a \nperiod beyond one year due any reason, or the operator does not have the \nrequired crew/personnel/resources for operating such aircraft/fleet. \n16.5. Changes in Operations Specifications of Aircraft\nThe request for change of Operational Specifications shall be submitted with \nAppendix M of Air Operator Certification Manual along with a copy of requisite \napprovals for the revised Operations specification elements."
+  },
+  {
+   "chunk_id": "S3-C-II:000:0",
+   "doc": "CAR S3 C-II (Scheduled)",
+   "version": "Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026)",
+   "status": "final",
+   "section": "front",
+   "page": 1,
+   "rrf": 0.02736,
+   "bm25": 8.496,
+   "dense": 0.701,
+   "text": "[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section front]\nGOVERNMENT OF INDIA \nOFFICE OF THE DIRECTOR GENERAL OF CIVIL AVIATION \nTECHNICAL CENTRE, OPP SAFDARJUNG AIRPORT, NEW DELHI \n \n \nSECTION 3 AIR TRANSPORT \nSERIES \u2018C\u2019 PART II \nISSUE II, 19th APRIL, 2022 \nEFFECTIVE: FORTHWITH \n \nFile No.: AV.14027/09/2021-AT.1 \n \nSUBJECT: \nMinimum Requirements for Grant of Air Operator Certificate to \nOperate Scheduled Air Transport Services (Passenger)."
+  },
+  {
+   "chunk_id": "S3-C-II:014:1",
+   "doc": "CAR S3 C-II (Scheduled)",
+   "version": "Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026)",
+   "status": "final",
+   "section": "14",
+   "page": 11,
+   "rrf": 0.0272,
+   "bm25": 7.384,
+   "dense": 0.7184,
+   "text": "[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section 14 GENERAL REQUIREMENTS AND CONDITIONS FOR OPERATION (paras 14.18-14.21)]\n14.18. The AOC holder shall issue passenger tickets in accordance with the \nprovisions of the Carriage by Air Act, 1972 and any other requirements \nwhich may be prescribed by DGCA. The tickets shall stipulate the conditions \nof carriage including the liability of the operator. \n14.19. The operator shall maintain a current insurance for an amount adequate to \ncover its liability towards passengers and their baggage, crew, cargo, hull \nloss and third-party risks in compliance with the requirements of the \nCarriage by Air Act, 1972, or any other applicable law. \n14.20. The operator shall intimate slots and/or flights not operated for a \nconsiderable period to DGCA and all concerned agencies every month. \n14.21. The Operator shall obtain necessary approval from all concerned agencies \nbefore combining/ re-routing any flight under normal conditions of operation. \nHowever, no prior clearance will be required for re-routing of flights on \naccount of conditions stipulated in CAR Section 3 Series F Part I."
+  }
+ ],
+ "prompt": "--- Excerpt 1 ---\n[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section 8 ORGANIZATION AND PERSONNEL (paras 8.10-8.11)]\n8.10. The applicant shall have technical personnel to oversee the Continued\nAirworthiness and Maintenance including contractual maintenance, as required \nunder CAR M. \nNote: - DGCA may allow, with the approval of the competent authority, a \nfew appropriately qualified and licensed foreign engineers to carry out and \ncertify maintenance work of Indian registered aircraft for a limited period to \nenable engineers of the operator to acquire necessary maintenance \nexperience for acquiring the type endorsement. \nSECTION 3 AIR TRANSPORT \n19th APRIL 2022 \n \n \n \n8.11. The operator shall ensure that both operational and ground staff dealing\nwith passengers, baggage, and cargo undergo initial and recurrent Dangerous \nGoods training programme in accordance with CAR Section 11 Series C Part \nI.\n\n--- Excerpt 2 ---\n[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section 9 FACILITIES (paras 9.1-9.7)]\n9. FACILITIES\n9.1. The operator shall have an approved main operational base which may be \nsupported by sub-bases commensurate with scale of operations. The main \nbase shall have appropriate mechanism to supervise and monitor the entire \noperations. \n9.2. The operator shall have adequate arrangement for ground handling, \npreparation of load and trim sheet, flight dispatch and passenger/cargo \nhandling. The staff should have undergone the training and checks as specified \nby DGCA. The requirements specified in this regard as per applicable CARs \nunder Section 8 (Aircraft Operations) shall be followed. Further, the operator \nshall also maintain any other such facilities that may be required as per \napplicable CARs under Section 8. \n9.3. The operator shall have appropriate arrangements for ensuring Continuing \nAirworthiness as per requirements contained in CAR-M, as well as \nmaintenance arrangements in consonance with the requirements contained in \nCAR 145. \n9.4. The operator shall have facilities for conducting breath-analyzer examination \nof its aviation personnel as specified in CAR Section 5 Series F Part III. \n9.5. The operator shall have suitable arrangements for examination of its aviation \npersonnel for consumption of psychoactive substances as specified in CAR \nSection 5 Series F Part V. \n9.6. The operator shall have approved arrangements/ facilities and manpower \nfor imparting training (including refresher training) to their flight crew, cabin \ncrew, flight dispatchers and other operational staff. \n9.7. The operator shall implement flight data analysis program as per requirements \nlaid down in DGCA CAR Section 5 Series F Part II .\n\n--- Excerpt 3 ---\n[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section 16 AMENDMENTS TO AIR OPERATOR CERTIFICATE (paras 16.1-16.5)]\n16. AMENDMENTS TO AIR OPERATOR CERTIFICATE \n16.1. Addition of same type of Aircraft\n16.1.1 The operator shall ensure the compliance of paid-up capital requirements \ncommensurate to the type and number of aircraft as laid down in para 3.2 of \nthis CAR. \n16.1.2 The request for addition of same type of aircraft shall be submitted along with \nfollowing documents: \ni. \nDuly filled Appendix M of CAP3100, \nii. \nCopy of valid C of R, C of A, ARC, Noise, Weight Schedule. \n \niii. \nInsurance coverage for Aircraft, Passengers & Cargo, Third Party \nliabilities, Crew members. \niv. \nRequisite supporting documents along with approvals for the \nOperations Specifications proposed to be endorsed for the aircraft. \nv. \nAny other document which may be required by DGCA. \n16.2. Addition of new type of Aircraft\nThe operator shall submit a formal application with dully filled Appendices \nA/B/C of CAP3100, along with updated manuals for the purpose of certification \nfor the new type of aircraft as per Air Operator Certification Manual. \n16.3. Foreign Registered Aircraft on Dry/Wet/Damp Lease\n16.3.1 An operator may operate a civil aircraft which is leased to it without crew\nand is registered in a country which is a party to the Convention on \nInternational Civil Aviation and meets the requirements specified in CAR \nSection 3 Series C Part XIII. \n16.3.2 An operator may also operate foreign aircraft on wet/damp lease from\na foreign operator subject to compliance of requirements specified in CAR \nSection 3 Series C Part I. \n \nSECTION 3 AIR TRANSPORT \n19th APRIL 2022 \n \n \n16.4. Removal of Aircraft from AOC\n16.4.1. The operator shall ensure that the aircraft which have been deregistered \nare removed from the AOC. Request for removal of any aircraft from the \nAOC shall be submitted along with the copy of certificate of de-registration \nin respect of the aircraft. \n16.4.2. Any of the aircraft endorsed on the AOC which has not been utilized for \nscheduled operations for a period of one year, or is likely to be grounded \nfor a period beyond one year shall be removed from the AOC, unless a \npermission has been obtained from DGCA to retain any such aircraft on \nthe AOC. However, the operator shall remain responsible for regulatory \ncompliances in respect of such aircraft as long as the aircraft is not de-\nregistered. The aircraft so removed can be added back to the AOC after \ncomplying the applicable requirements for addition of aircraft. \n16.4.3. DGCA may also remove any such aircraft from the AOC, where the aircraft \nhas not been utilized for scheduled operations for a period of one year, or \nit is reasonably expected that the aircraft is likely to remain grounded for a \nperiod beyond one year due any reason, or the operator does not have the \nrequired crew/personnel/resources for operating such aircraft/fleet. \n16.5. Changes in Operations Specifications of Aircraft\nThe request for change of Operational Specifications shall be submitted with \nAppendix M of Air Operator Certification Manual along with a copy of requisite \napprovals for the revised Operations specification elements.\n\n--- Excerpt 4 ---\n[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section front]\nGOVERNMENT OF INDIA \nOFFICE OF THE DIRECTOR GENERAL OF CIVIL AVIATION \nTECHNICAL CENTRE, OPP SAFDARJUNG AIRPORT, NEW DELHI \n \n \nSECTION 3 AIR TRANSPORT \nSERIES \u2018C\u2019 PART II \nISSUE II, 19th APRIL, 2022 \nEFFECTIVE: FORTHWITH \n \nFile No.: AV.14027/09/2021-AT.1 \n \nSUBJECT: \nMinimum Requirements for Grant of Air Operator Certificate to \nOperate Scheduled Air Transport Services (Passenger).\n\n--- Excerpt 5 ---\n[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section 14 GENERAL REQUIREMENTS AND CONDITIONS FOR OPERATION (paras 14.18-14.21)]\n14.18. The AOC holder shall issue passenger tickets in accordance with the \nprovisions of the Carriage by Air Act, 1972 and any other requirements \nwhich may be prescribed by DGCA. The tickets shall stipulate the conditions \nof carriage including the liability of the operator. \n14.19. The operator shall maintain a current insurance for an amount adequate to \ncover its liability towards passengers and their baggage, crew, cargo, hull \nloss and third-party risks in compliance with the requirements of the \nCarriage by Air Act, 1972, or any other applicable law. \n14.20. The operator shall intimate slots and/or flights not operated for a \nconsiderable period to DGCA and all concerned agencies every month. \n14.21. The Operator shall obtain necessary approval from all concerned agencies \nbefore combining/ re-routing any flight under normal conditions of operation. \nHowever, no prior clearance will be required for re-routing of flights on \naccount of conditions stipulated in CAR Section 3 Series F Part I.\n\n--- Question ---\nWhat does para 7.2 of CAR Section 3 Series C Part II say?\n\nAnswer:",
+ "answer": "NOT FOUND.",
+ "abstained": false,
+ "gen_latency_s": 4.48,
+ "thinking": null,
+ "gen_meta": {
+  "done_reason": "stop",
+  "prompt_eval_count": 2070,
+  "eval_count": 4
+ },
+ "total_latency_s": 7.37,
+ "id": "t074",
+ "kind": "citation",
+ "expected": {
+  "doc": "CAR S3 C-II (Scheduled)",
+  "section": "7.2"
+ },
+ "not_found": false,
+ "retrieval_hit": false,
+ "auto_pass": false
+}

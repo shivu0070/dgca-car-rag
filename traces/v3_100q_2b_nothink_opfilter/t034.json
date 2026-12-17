@@ -1,0 +1,90 @@
+{
+ "question": "What minimum maximum-certified-take-off-mass applies to helicopters used in scheduled air transport services?",
+ "model": "qwen3.5:2b",
+ "think": false,
+ "mode": "hybrid",
+ "k": 5,
+ "op_filter": true,
+ "retrieved": [
+  {
+   "chunk_id": "S3-C-II:007:0",
+   "doc": "CAR S3 C-II (Scheduled)",
+   "version": "Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026)",
+   "status": "final",
+   "section": "7",
+   "page": 5,
+   "rrf": 0.03279,
+   "bm25": 11.649,
+   "dense": 0.7568,
+   "text": "[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section 7 AIRCRAFT REQUIREMENTS (paras 7.1-7.6)]\n7. AIRCRAFT REQUIREMENTS \n7.1. As prescribed in Schedule XI of the Aircraft Rules, 1937, only multi-engine \naircraft with maximum certified take off mass of not less than 5700 Kilograms \nin case of aeroplanes and 3175 Kilograms in case of helicopters shall be used \nto undertake scheduled air transport services, and the aircraft shall meet the \nrequirements as may be specified by the Director-General, from time to time. \n7.2. The applicant shall have a fleet of minimum 05 (five) aircraft either by outright \npurchase, or, through commercial dry lease. The aircraft shall be registered in \nIndia and holding a Certificate of Airworthiness in Normal Passenger category. \nSECTION 3 AIR TRANSPORT \n19th APRIL 2022 \n \n \n \n7.3. Notwithstanding the requirement under para 7.2 above, in order to facilitate the \nstart of the operations, the applicant will be permitted to start the operation with \none aircraft and meet the requirement for a fleet of 05 (five) aircraft within a \nperiod of one year from the date of obtaining AOC. \n7.4. For import/ acquisition of aircraft, the applicant shall obtain permission from \nDGCA. \n7.5. The aircraft proposed to be imported for undertaking Scheduled Air Transport \nService shall meet the age related requirements as specified in CAR Section \n2, Series \u2018F\u2019, Part XX. \n7.6. The applicant shall ensure that aircraft : - \ni. \nhas a type certificate issued/validated/accepted by DGCA; \nii. \nis maintained in an approved maintenance organization and certified \nby licensed personnel; \niii. \ncontinued airworthiness is managed by an approved Continuing \nAirworthiness Management Organization(CAMO); \niv. \nremains airworthy during its operation and complies with applicable \nAircraft Rules, 1937 and Civil Aviation Requirements; \nv. \nis fitted with appropriate instruments and equipment suitable for the \ntype of operations in which it is engaged."
+  },
+  {
+   "chunk_id": "S3-C-II:001:0",
+   "doc": "CAR S3 C-II (Scheduled)",
+   "version": "Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026)",
+   "status": "final",
+   "section": "1",
+   "page": 1,
+   "rrf": 0.03175,
+   "bm25": 9.292,
+   "dense": 0.7255,
+   "text": "[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section 1 INTRODUCTION]\n1. INTRODUCTION\nSub-rule 1 of Rule 134 of the Aircraft Rules, 1937 specifies that no person \nshall operate any Scheduled Air Transport Service from, to, in, or across India \nexcept with the permission of the central government, granted under and in \naccordance with and subject to the provisions of Schedule XI to the Aircraft \nRules, 1937. Accordingly, DGCA grants an Air Operator Certificate to operate \nScheduled Air Transport Services in pursuance to sub rule (1) of Rule 134 of \nAircraft Rules, 1937. \nThis Civil Aviation Requirement contains the minimum requirements for grant \nof Air Operator Certificate to operate Scheduled Air Transport Services \n(Passenger). These requirements are complimentary to the requirements of \nICAO Annex 6 Part I & Part III, as applicable. \nThis CAR is issued under provisions of Rule 133A of the Aircraft Rules, 1937."
+  },
+  {
+   "chunk_id": "S3-C-II:021:1",
+   "doc": "CAR S3 C-II (Scheduled)",
+   "version": "Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026)",
+   "status": "final",
+   "section": "ANNEXURE-IV",
+   "page": 24,
+   "rrf": 0.0315,
+   "bm25": 8.308,
+   "dense": 0.7265,
+   "text": "[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section ANNEXURE-IV]\n(i) \nThe operator will deploy atleast 10% in categories-II of the capacity \ndeployed on the categories-I routes. \n(ii) \nThe operator will deploy atleast 1% in categories-IIA of the capacity \ndeployed on categories-I routes. \n(iii) \nThe operator will deploy atleast 35% in categories-III routes of the capacity \ndeployed on categories-I routes. \nWithdrawal or revision of the domestic operations to and within Northeast region, \nIsland territories and Ladakh subject to full compliance with RDG can be done under \nprior intimation to ministry of Civil Aviation and DGCA atleast 3 months before the \nwithdrawal or revision of the service. \n\nRoutes under different Categories will be reviewed by Ministry of Civil Aviation once \nin every five years from the year of issue of the RDG or as and when required on \nneed basis. \nNote 1 :  A service operated on Category-I route as a part of international air service \nSECTION 3 AIR TRANSPORT \n19th APRIL 2022 \n\nwill not be reckoned for the above purpose. \n\nNote 2 : Capacity deployed will be reckoned in available Seat Kilometers (ASKM). For \nthe purpose of meeting the RDG requirements. The scheduled airlines (both air \ntransport operators and commuter operators) are permitted to trade available seat \nkilometers (ASKM) of helicopters and other small aircrafts (maximum AUW not \nexceeding 40 tons) operating under regional connectivity scheme to extend the last \nmile connectivity seamlessly to underserved or unserved areas. \n\nNote 3 : On multiple sector routes like Delhi- Kolkatta- Guwahati-Imphal, the capacity \nprovided on Delhi \u2013 Kolkatta sector will be counted towards Category- I that provided \non Kolkatta \u2013 Guwahati sector towards Category-II and the capacity on Guwahati-\nimphal sector will be counted towards service exclusively within Category \u2013IIA. \n\nNote 4: The revised categorization of routes under RDG will be effective from the \nwinter schedule of 2017. \nSECTION 3 AIR TRANSPORT \n19th APRIL 2022"
+  },
+  {
+   "chunk_id": "S3-C-II:000:0",
+   "doc": "CAR S3 C-II (Scheduled)",
+   "version": "Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026)",
+   "status": "final",
+   "section": "front",
+   "page": 1,
+   "rrf": 0.02967,
+   "bm25": 7.254,
+   "dense": 0.7251,
+   "text": "[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section front]\nGOVERNMENT OF INDIA \nOFFICE OF THE DIRECTOR GENERAL OF CIVIL AVIATION \nTECHNICAL CENTRE, OPP SAFDARJUNG AIRPORT, NEW DELHI \n \n \nSECTION 3 AIR TRANSPORT \nSERIES \u2018C\u2019 PART II \nISSUE II, 19th APRIL, 2022 \nEFFECTIVE: FORTHWITH \n \nFile No.: AV.14027/09/2021-AT.1 \n \nSUBJECT: \nMinimum Requirements for Grant of Air Operator Certificate to \nOperate Scheduled Air Transport Services (Passenger)."
+  },
+  {
+   "chunk_id": "S3-C-II:011:0",
+   "doc": "CAR S3 C-II (Scheduled)",
+   "version": "Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026)",
+   "status": "final",
+   "section": "11",
+   "page": 10,
+   "rrf": 0.02942,
+   "bm25": 7.863,
+   "dense": 0.6962,
+   "text": "[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section 11 GRANT OF AIR OPERATOR CERTIFICATE (paras 11.1-11.3)]\n11. GRANT OF AIR OPERATOR CERTIFICATE \n11.1. The Air Operator Certificate for Scheduled Air Transport Services shall be \ngranted upon successful completion of the process as contained in Air \nOperators Certification Manual (CAP3100) wherein the applicant would be \nrequired to demonstrate, to the satisfaction of DGCA, an adequate \norganization, method of control and supervision of flight operations, training \nprogrammes as well as ground handling and maintenance arrangements \nconsistent with the nature and extent of the intended operation. \n11.2. AOC shall be issued along with the Operations Specifications for Scheduled \nOperations stipulating any conditions, if considered necessary. \n11.3. The Air Operator Certificate shall be initially issued for a period not exceeding \none year. The AOC may be extended further for the remaining period not \nexceeding five years provided the aircraft fleet has been augmented to \nminimum of five aircraft as per paras 7.2 and 7.3 of this CAR. For extension \nof validity of the AOC beyond one year, the Operator shall submit application \nas per Para 15 of this CAR no later than 15 days before the expiry of the \nAOC. No fees and security clearance shall be required in such cases."
+  }
+ ],
+ "prompt": "--- Excerpt 1 ---\n[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section 7 AIRCRAFT REQUIREMENTS (paras 7.1-7.6)]\n7. AIRCRAFT REQUIREMENTS \n7.1. As prescribed in Schedule XI of the Aircraft Rules, 1937, only multi-engine \naircraft with maximum certified take off mass of not less than 5700 Kilograms \nin case of aeroplanes and 3175 Kilograms in case of helicopters shall be used \nto undertake scheduled air transport services, and the aircraft shall meet the \nrequirements as may be specified by the Director-General, from time to time. \n7.2. The applicant shall have a fleet of minimum 05 (five) aircraft either by outright \npurchase, or, through commercial dry lease. The aircraft shall be registered in \nIndia and holding a Certificate of Airworthiness in Normal Passenger category. \nSECTION 3 AIR TRANSPORT \n19th APRIL 2022 \n \n \n \n7.3. Notwithstanding the requirement under para 7.2 above, in order to facilitate the \nstart of the operations, the applicant will be permitted to start the operation with \none aircraft and meet the requirement for a fleet of 05 (five) aircraft within a \nperiod of one year from the date of obtaining AOC. \n7.4. For import/ acquisition of aircraft, the applicant shall obtain permission from \nDGCA. \n7.5. The aircraft proposed to be imported for undertaking Scheduled Air Transport \nService shall meet the age related requirements as specified in CAR Section \n2, Series \u2018F\u2019, Part XX. \n7.6. The applicant shall ensure that aircraft : - \ni. \nhas a type certificate issued/validated/accepted by DGCA; \nii. \nis maintained in an approved maintenance organization and certified \nby licensed personnel; \niii. \ncontinued airworthiness is managed by an approved Continuing \nAirworthiness Management Organization(CAMO); \niv. \nremains airworthy during its operation and complies with applicable \nAircraft Rules, 1937 and Civil Aviation Requirements; \nv. \nis fitted with appropriate instruments and equipment suitable for the \ntype of operations in which it is engaged.\n\n--- Excerpt 2 ---\n[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section 1 INTRODUCTION]\n1. INTRODUCTION\nSub-rule 1 of Rule 134 of the Aircraft Rules, 1937 specifies that no person \nshall operate any Scheduled Air Transport Service from, to, in, or across India \nexcept with the permission of the central government, granted under and in \naccordance with and subject to the provisions of Schedule XI to the Aircraft \nRules, 1937. Accordingly, DGCA grants an Air Operator Certificate to operate \nScheduled Air Transport Services in pursuance to sub rule (1) of Rule 134 of \nAircraft Rules, 1937. \nThis Civil Aviation Requirement contains the minimum requirements for grant \nof Air Operator Certificate to operate Scheduled Air Transport Services \n(Passenger). These requirements are complimentary to the requirements of \nICAO Annex 6 Part I & Part III, as applicable. \nThis CAR is issued under provisions of Rule 133A of the Aircraft Rules, 1937.\n\n--- Excerpt 3 ---\n[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section ANNEXURE-IV]\n(i) \nThe operator will deploy atleast 10% in categories-II of the capacity \ndeployed on the categories-I routes. \n(ii) \nThe operator will deploy atleast 1% in categories-IIA of the capacity \ndeployed on categories-I routes. \n(iii) \nThe operator will deploy atleast 35% in categories-III routes of the capacity \ndeployed on categories-I routes. \nWithdrawal or revision of the domestic operations to and within Northeast region, \nIsland territories and Ladakh subject to full compliance with RDG can be done under \nprior intimation to ministry of Civil Aviation and DGCA atleast 3 months before the \nwithdrawal or revision of the service. \n\nRoutes under different Categories will be reviewed by Ministry of Civil Aviation once \nin every five years from the year of issue of the RDG or as and when required on \nneed basis. \nNote 1 :  A service operated on Category-I route as a part of international air service \nSECTION 3 AIR TRANSPORT \n19th APRIL 2022 \n\nwill not be reckoned for the above purpose. \n\nNote 2 : Capacity deployed will be reckoned in available Seat Kilometers (ASKM). For \nthe purpose of meeting the RDG requirements. The scheduled airlines (both air \ntransport operators and commuter operators) are permitted to trade available seat \nkilometers (ASKM) of helicopters and other small aircrafts (maximum AUW not \nexceeding 40 tons) operating under regional connectivity scheme to extend the last \nmile connectivity seamlessly to underserved or unserved areas. \n\nNote 3 : On multiple sector routes like Delhi- Kolkatta- Guwahati-Imphal, the capacity \nprovided on Delhi \u2013 Kolkatta sector will be counted towards Category- I that provided \non Kolkatta \u2013 Guwahati sector towards Category-II and the capacity on Guwahati-\nimphal sector will be counted towards service exclusively within Category \u2013IIA. \n\nNote 4: The revised categorization of routes under RDG will be effective from the \nwinter schedule of 2017. \nSECTION 3 AIR TRANSPORT \n19th APRIL 2022\n\n--- Excerpt 4 ---\n[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section front]\nGOVERNMENT OF INDIA \nOFFICE OF THE DIRECTOR GENERAL OF CIVIL AVIATION \nTECHNICAL CENTRE, OPP SAFDARJUNG AIRPORT, NEW DELHI \n \n \nSECTION 3 AIR TRANSPORT \nSERIES \u2018C\u2019 PART II \nISSUE II, 19th APRIL, 2022 \nEFFECTIVE: FORTHWITH \n \nFile No.: AV.14027/09/2021-AT.1 \n \nSUBJECT: \nMinimum Requirements for Grant of Air Operator Certificate to \nOperate Scheduled Air Transport Services (Passenger).\n\n--- Excerpt 5 ---\n[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section 11 GRANT OF AIR OPERATOR CERTIFICATE (paras 11.1-11.3)]\n11. GRANT OF AIR OPERATOR CERTIFICATE \n11.1. The Air Operator Certificate for Scheduled Air Transport Services shall be \ngranted upon successful completion of the process as contained in Air \nOperators Certification Manual (CAP3100) wherein the applicant would be \nrequired to demonstrate, to the satisfaction of DGCA, an adequate \norganization, method of control and supervision of flight operations, training \nprogrammes as well as ground handling and maintenance arrangements \nconsistent with the nature and extent of the intended operation. \n11.2. AOC shall be issued along with the Operations Specifications for Scheduled \nOperations stipulating any conditions, if considered necessary. \n11.3. The Air Operator Certificate shall be initially issued for a period not exceeding \none year. The AOC may be extended further for the remaining period not \nexceeding five years provided the aircraft fleet has been augmented to \nminimum of five aircraft as per paras 7.2 and 7.3 of this CAR. For extension \nof validity of the AOC beyond one year, the Operator shall submit application \nas per Para 15 of this CAR no later than 15 days before the expiry of the \nAOC. No fees and security clearance shall be required in such cases.\n\n--- Question ---\nWhat minimum maximum-certified-take-off-mass applies to helicopters used in scheduled air transport services?\n\nAnswer:",
+ "answer": "Based on Excerpt 1, Section 7.1, the minimum maximum certified take-off mass for helicopters is **3175 Kilograms**.\n\n**Quote:** \"...only multi-engine aircraft with maximum certified take off mass of not less than 5700 Kilograms in case of aeroplanes and **3175 Kilograms in case of helicopters** shall be used...\"\n**Citation:** (CAR S3 C-II, Issue II, 19 Apr 2022, Rev 3, para 7.1)",
+ "abstained": false,
+ "gen_latency_s": 10.77,
+ "thinking": null,
+ "gen_meta": {
+  "done_reason": "stop",
+  "prompt_eval_count": 1948,
+  "eval_count": 116
+ },
+ "total_latency_s": 13.49,
+ "id": "t034",
+ "kind": "numeric",
+ "expected": {
+  "doc": "CAR S3 C-II (Scheduled)",
+  "section": "7.1"
+ },
+ "not_found": false,
+ "retrieval_hit": true,
+ "auto_pass": false
+}

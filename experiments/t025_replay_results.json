@@ -1,0 +1,23 @@
+{
+ "all_5_chunks": {
+  "answer": "Rs. 10.00 Crores\n\n**Supporting Excerpt:**\n4.2 The applicant shall meet the paid up capital requirements as prescribed below:\nFleet Strength \nMinimum Paid-up capital \nRs. In Crores \nUp to 2 aero planes/helicopters \n2.00 \nMore than 2 and upto 5 aero planes/helicopters \n5.00 \nMore than 5 and upto 10 aero planes/ helicopters \n10.00 \nMore than 10 aero planes/helicopters \n15.00\n\n**Citation:**\n(CAR S3 C-III (NSOP), Issue III, 9 Aug 2024, Rev 1 (7 Apr 2026), final, section 4 ELIGIBILITY REQUIREMENTS, para 4.2)",
+  "latency_s": 11.12,
+  "done_reason": "stop",
+  "prompt_eval_count": 2332,
+  "eval_count": 182
+ },
+ "correct_chunk_only": {
+  "answer": "Rs. 10.00 Crores\n\n**Supporting Excerpt:**\n4.2 The applicant shall meet the paid up capital requirements as prescribed below:\nFleet Strength \nMinimum Paid-up capital \nRs. In Crores \nUp to 2 aero planes/helicopters \n2.00 \nMore than 2 and upto 5 aero planes/helicopters \n5.00 \nMore than 5 and upto 10 aero planes/ helicopters \n10.00 \nMore than 10 aero planes/helicopters \n15.00\n\n**Citation:**\n(CAR S3 C-III (NSOP) | Issue III, 9 Aug 2024, Rev 1 (7 Apr 2026), final, section 4 ELIGIBILITY REQUIREMENTS (paras 4.1-4.5), paragraph 4.2)\n\n**Reasoning:**\nThe question asks for the minimum paid-up capital for an NSOP applicant operating exactly 5 aeroplanes. According to Excerpt 1, paragraph 4.2, the category \"More than 2 and upto 5 aero planes/helicopters\" corresponds to a minimum paid-up capital of Rs. 5.00 Crores. However, the question specifies \"exactly 5\". The regulation states \"upto 5\", which implies that operating *up to* 5 aeroplanes falls under this bracket. Operating exactly 5 is within the range of \"More than 2 and upto 5\". Therefore, the applicable rate is Rs. 5.00 Crores.\n\n**Correction/Refinement based on strict interpretation:**\nWait, let me re-read the specific wording carefully.\n\"Up to 2 aero planes/helicopters\" -> 2.00\n\"More than 2 and upto 5 aero planes/helicopters\" -> 5.00\n\"More than 5 and upto 10 aero planes/helicopters\" -> 10.00\n\nThe question asks for \"exactly 5\". Since 5 is included in the range \"upto 5\", the correct rate is Rs. 5.00 Crores.\n\n**Final Answer Formulation:**\nRs. 5.00 Crores\n\n**Supporting Excerpt:**\n4.2 The applicant shall meet the paid up capital requirements as prescribed below:\nFleet Strength \nMinimum Paid-up capital \nRs. In Crores \nUp to 2 aero planes/helicopters \n2.00 \nMore than 2 and upto 5 aero planes/helicopters \n5.00 \nMore than 5 and upto 10 aero planes/ helicopters \n10.00 \nMore than 10 aero planes/helicopters \n15.00\n\n**Citation:**\n(CAR S3 C-III (NSOP) | Issue III, 9 Aug 2024, Rev 1 (7 Apr 2026), final, section 4 ELIGIBILITY REQUIREMENTS (paras 4.1-4.5), paragraph 4.2)\n\n**Reasoning:**\nThe excerpt states that for \"More than 2 and upto 5 aero planes/helicopters\", the minimum paid",
+  "latency_s": 40.48,
+  "done_reason": "length",
+  "prompt_eval_count": 722,
+  "eval_count": 700
+ },
+ "correct_chunk_as_rows": {
+  "answer": "Rs 5.00 crore\n\n**Supporting Excerpt:**\n4.2 The applicant shall meet the paid up capital requirements as prescribed below:\nMinimum paid-up capital by fleet strength (Rs crore):\n- More than 2 and up to 5 aeroplanes/helicopters: Rs 5.00 crore",
+  "latency_s": 5.41,
+  "done_reason": "stop",
+  "prompt_eval_count": 737,
+  "eval_count": 70
+ }
+}

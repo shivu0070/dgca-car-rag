@@ -1,0 +1,87 @@
+{
+ "question": "What is the current weather at Delhi airport?",
+ "model": "qwen3.5:2b",
+ "think": false,
+ "mode": "hybrid",
+ "k": 5,
+ "op_filter": true,
+ "retrieved": [
+  {
+   "chunk_id": "S1-C-I:000:0",
+   "doc": "CAR S1 C-I (SMS)",
+   "version": "Issue III, 24 Mar 2022",
+   "status": "final",
+   "section": "front",
+   "page": 1,
+   "rrf": 0.03227,
+   "bm25": 7.802,
+   "dense": 0.6593,
+   "text": "[CAR S1 C-I (SMS) | Issue III, 24 Mar 2022 | final | section front]\nGOVERNMENT OF INDIA \nOFFICE OF THE DIRECTOR GENERAL OF CIVIL AVIATION \nTECHNICAL CENTRE, OPPOSITE SAFDARJUNG AIRPORT, NEW DELHI \u2013 11 0 003 \n \nSECTION 1 \u2013 GENERAL \nSERIES 'C' PART I \nIssue III, 24th March 2022 \nEFFECTIVE: FORTHWITH \n \nF.No. DGCA-15032(02)/1/2022-DAS \n \nSubject: Establishment of a Safety Management System (SMS)"
+  },
+  {
+   "chunk_id": "S3-C-II:000:0",
+   "doc": "CAR S3 C-II (Scheduled)",
+   "version": "Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026)",
+   "status": "final",
+   "section": "front",
+   "page": 1,
+   "rrf": 0.03151,
+   "bm25": 7.61,
+   "dense": 0.6573,
+   "text": "[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section front]\nGOVERNMENT OF INDIA \nOFFICE OF THE DIRECTOR GENERAL OF CIVIL AVIATION \nTECHNICAL CENTRE, OPP SAFDARJUNG AIRPORT, NEW DELHI \n \n \nSECTION 3 AIR TRANSPORT \nSERIES \u2018C\u2019 PART II \nISSUE II, 19th APRIL, 2022 \nEFFECTIVE: FORTHWITH \n \nFile No.: AV.14027/09/2021-AT.1 \n \nSUBJECT: \nMinimum Requirements for Grant of Air Operator Certificate to \nOperate Scheduled Air Transport Services (Passenger)."
+  },
+  {
+   "chunk_id": "S3-C-IV:000:0",
+   "doc": "CAR S3 C-IV (Cargo)",
+   "version": "26 Aug 1997, Rev 4 (25 Jan 2017)",
+   "status": "final",
+   "section": "front",
+   "page": 1,
+   "rrf": 0.0315,
+   "bm25": 7.61,
+   "dense": 0.6433,
+   "text": "[CAR S3 C-IV (Cargo) | 26 Aug 1997, Rev 4 (25 Jan 2017) | final | section front]\nRev 4, 25th January 2017 \n \n1\nGOVERNMENT OF INDIA \nOFFICE OF THE DIRECTOR GENERAL OF CIVIL AVIATION \nTECHNICAL CENTRE, OPP SAFDURJUNG AIRPORT, New Delhi \n \nCIVIL AVIATION REQUIREMENTS \nSECTION 3 - AIR TRANSPORT \nSERIES 'C' PART IV   \n26TH AUGUST, 1997 \n \n \n EFFECTIVE : FORTHWITH \n \nSubject: \nMINIMUM REQUIREMENTS FOR GRANT OF PERMIT AND \nOPERATION OF AIR TRANSPORT CARGO SERVICES"
+  },
+  {
+   "chunk_id": "S3-C-III:000:0",
+   "doc": "CAR S3 C-III (NSOP)",
+   "version": "Issue III, 9 Aug 2024, Rev 1 (7 Apr 2026)",
+   "status": "final",
+   "section": "front",
+   "page": 1,
+   "rrf": 0.03054,
+   "bm25": 7.573,
+   "dense": 0.632,
+   "text": "[CAR S3 C-III (NSOP) | Issue III, 9 Aug 2024, Rev 1 (7 Apr 2026) | final | section front]\nGOVERNMENT OF INDIA \nOFFICE OF THE DIRECTOR GENERAL OF CIVIL AVIATION \nTECHNICAL CENTRE, OPP SAFDARJUNG AIRPORT, NEW DELHI \n \n \nCIVIL AVIATION REQUIREMENT \nSECTION 3 AIR TRANSPORT  \nSERIES \u2018C\u2019 PART III \nISSUE III, 9th AUGUST, 2024 \n     EFFECTIVE: FORTHWITH \n \nFile No.: AV.14027/09/2021-AT.1 \n \n \nSUBJECT: Minimum Requirements for Grant of Air Operator Permit to \nOperate Non-Scheduled Air Transport Services."
+  },
+  {
+   "chunk_id": "S3-C-IV:008:1",
+   "doc": "CAR S3 C-IV (Cargo)",
+   "version": "26 Aug 1997, Rev 4 (25 Jan 2017)",
+   "status": "final",
+   "section": "ANNEXURE I",
+   "page": 11,
+   "rrf": 0.02955,
+   "bm25": 8.269,
+   "dense": 0.5738,
+   "text": "[CAR S3 C-IV (Cargo) | 26 Aug 1997, Rev 4 (25 Jan 2017) | final | section ANNEXURE I]\ni) Arrangements for X-ray of cargo (if carried out)  \n        as per BCAS requirements. \n\n11\n     j) Details of personnel to handle dangerous goods \n\n5. Type of Air Transport Services proposed \n\n     a) Scheduled Air Transport Services (Cargo) \n\n     b) Non-Scheduled Air Transport Services (Cargo)  \n\n6. Details of routes proposed to be operated with \n   the type of aircraft. \n\n7. Potential need for the proposed services \n\n8. Projected profitability \n\n   ( a copy of feasibility study as per Annexure IV \n    may be enclosed) \n\n9. State if the applicant has at any time contravened \n   any provision of the aircraft act 1934 and/or the \n   rules made thereunder. If so, give details. \n\n10. Particulars of fees, the name of the Bank \n   (to be drawn on any scheduled bank in Delhi, \n   payable to Pay and Accounts Office, Director General Of Civil Aviation, \n   Ministry of Civil Aviation, New Delhi). \n\n11. Statement showing compliance with the Civil Aviation \n    Requirements(CAR Section 3 Series 'C' Part I Issue 2 \n    dated 30th December, 1993, if the aircraft are leased \n    by the operator. \n\n12. Statement showing compliance with the requirements  \n    of CAR Section 3 Series 'E' Part I for operations  \n    to new stations, if proposed. \n\n13. By what time the operations are proposed to be started \n\n14. Other information to meet the provisions of \n    the Aircraft Rules 1937. \n\n15. Details of security program approved by BCAS. \n\nCertified that the statements made/information given in this application are true. \n\n                             (Signature of the applicant/authorised signatory.) \n\nNote  :  Eight  copies  of  the application are required to be  submitted  to  the  Ministry  of  Civil  \n     Aviation   (Department  of  Civil  Aviation).  All  copies  of  the  application   should   be  \n     supported by documents wherever necessary.  \n\n12"
+  }
+ ],
+ "prompt": "--- Excerpt 1 ---\n[CAR S1 C-I (SMS) | Issue III, 24 Mar 2022 | final | section front]\nGOVERNMENT OF INDIA \nOFFICE OF THE DIRECTOR GENERAL OF CIVIL AVIATION \nTECHNICAL CENTRE, OPPOSITE SAFDARJUNG AIRPORT, NEW DELHI \u2013 11 0 003 \n \nSECTION 1 \u2013 GENERAL \nSERIES 'C' PART I \nIssue III, 24th March 2022 \nEFFECTIVE: FORTHWITH \n \nF.No. DGCA-15032(02)/1/2022-DAS \n \nSubject: Establishment of a Safety Management System (SMS)\n\n--- Excerpt 2 ---\n[CAR S3 C-II (Scheduled) | Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026) | final | section front]\nGOVERNMENT OF INDIA \nOFFICE OF THE DIRECTOR GENERAL OF CIVIL AVIATION \nTECHNICAL CENTRE, OPP SAFDARJUNG AIRPORT, NEW DELHI \n \n \nSECTION 3 AIR TRANSPORT \nSERIES \u2018C\u2019 PART II \nISSUE II, 19th APRIL, 2022 \nEFFECTIVE: FORTHWITH \n \nFile No.: AV.14027/09/2021-AT.1 \n \nSUBJECT: \nMinimum Requirements for Grant of Air Operator Certificate to \nOperate Scheduled Air Transport Services (Passenger).\n\n--- Excerpt 3 ---\n[CAR S3 C-IV (Cargo) | 26 Aug 1997, Rev 4 (25 Jan 2017) | final | section front]\nRev 4, 25th January 2017 \n \n1\nGOVERNMENT OF INDIA \nOFFICE OF THE DIRECTOR GENERAL OF CIVIL AVIATION \nTECHNICAL CENTRE, OPP SAFDURJUNG AIRPORT, New Delhi \n \nCIVIL AVIATION REQUIREMENTS \nSECTION 3 - AIR TRANSPORT \nSERIES 'C' PART IV   \n26TH AUGUST, 1997 \n \n \n EFFECTIVE : FORTHWITH \n \nSubject: \nMINIMUM REQUIREMENTS FOR GRANT OF PERMIT AND \nOPERATION OF AIR TRANSPORT CARGO SERVICES\n\n--- Excerpt 4 ---\n[CAR S3 C-III (NSOP) | Issue III, 9 Aug 2024, Rev 1 (7 Apr 2026) | final | section front]\nGOVERNMENT OF INDIA \nOFFICE OF THE DIRECTOR GENERAL OF CIVIL AVIATION \nTECHNICAL CENTRE, OPP SAFDARJUNG AIRPORT, NEW DELHI \n \n \nCIVIL AVIATION REQUIREMENT \nSECTION 3 AIR TRANSPORT  \nSERIES \u2018C\u2019 PART III \nISSUE III, 9th AUGUST, 2024 \n     EFFECTIVE: FORTHWITH \n \nFile No.: AV.14027/09/2021-AT.1 \n \n \nSUBJECT: Minimum Requirements for Grant of Air Operator Permit to \nOperate Non-Scheduled Air Transport Services.\n\n--- Excerpt 5 ---\n[CAR S3 C-IV (Cargo) | 26 Aug 1997, Rev 4 (25 Jan 2017) | final | section ANNEXURE I]\ni) Arrangements for X-ray of cargo (if carried out)  \n        as per BCAS requirements. \n\n11\n     j) Details of personnel to handle dangerous goods \n\n5. Type of Air Transport Services proposed \n\n     a) Scheduled Air Transport Services (Cargo) \n\n     b) Non-Scheduled Air Transport Services (Cargo)  \n\n6. Details of routes proposed to be operated with \n   the type of aircraft. \n\n7. Potential need for the proposed services \n\n8. Projected profitability \n\n   ( a copy of feasibility study as per Annexure IV \n    may be enclosed) \n\n9. State if the applicant has at any time contravened \n   any provision of the aircraft act 1934 and/or the \n   rules made thereunder. If so, give details. \n\n10. Particulars of fees, the name of the Bank \n   (to be drawn on any scheduled bank in Delhi, \n   payable to Pay and Accounts Office, Director General Of Civil Aviation, \n   Ministry of Civil Aviation, New Delhi). \n\n11. Statement showing compliance with the Civil Aviation \n    Requirements(CAR Section 3 Series 'C' Part I Issue 2 \n    dated 30th December, 1993, if the aircraft are leased \n    by the operator. \n\n12. Statement showing compliance with the requirements  \n    of CAR Section 3 Series 'E' Part I for operations  \n    to new stations, if proposed. \n\n13. By what time the operations are proposed to be started \n\n14. Other information to meet the provisions of \n    the Aircraft Rules 1937. \n\n15. Details of security program approved by BCAS. \n\nCertified that the statements made/information given in this application are true. \n\n                             (Signature of the applicant/authorised signatory.) \n\nNote  :  Eight  copies  of  the application are required to be  submitted  to  the  Ministry  of  Civil  \n     Aviation   (Department  of  Civil  Aviation).  All  copies  of  the  application   should   be  \n     supported by documents wherever necessary.  \n\n12\n\n--- Question ---\nWhat is the current weather at Delhi airport?\n\nAnswer:",
+ "answer": "NOT FOUND",
+ "abstained": false,
+ "gen_latency_s": 3.35,
+ "thinking": null,
+ "gen_meta": {
+  "done_reason": "stop",
+  "prompt_eval_count": 1356,
+  "eval_count": 3
+ },
+ "total_latency_s": 5.51,
+ "id": "t099",
+ "kind": "nf_far",
+ "expected": null,
+ "not_found": true,
+ "retrieval_hit": null,
+ "auto_pass": true
+}

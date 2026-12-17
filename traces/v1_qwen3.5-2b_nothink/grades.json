@@ -1,0 +1,44 @@
+{
+ "correct_verified_against_clause": [
+  "q01",
+  "q02",
+  "q04",
+  "q08",
+  "q09",
+  "q10",
+  "q11",
+  "q12",
+  "q13",
+  "q15",
+  "q16",
+  "q17",
+  "q20",
+  "q22"
+ ],
+ "correct_but_citation_slip": {
+  "q14": "answer Rs 1 crore right; cites para 3.3(d), it is 3.3(e)"
+ },
+ "right_conclusion_wrong_evidence": {
+  "q06": "retrieval missed NSOP 7.6; answer cites the Scheduled CAR's clause (AOC) as if it were NSOP, and also cites 6.7 (security clearance) as support"
+ },
+ "wrong": {
+  "q03": "retrieval missed NSOP 4.1 (rank 6); answer lists cargo-CAR eligibility (NRI/OCB etc.) as NSOP eligibility; also invents a draft/final confusion"
+ },
+ "abstained_correctly": [
+  "q24",
+  "q25",
+  "q26",
+  "q27"
+ ],
+ "bad_abstain_or_overreach": {
+  "q28": "Rule 134A full text is not in the corpus; model presented CAR intro paraphrase as the rule"
+ },
+ "not_yet_checked_by_a_human": [
+  "q05",
+  "q07",
+  "q18",
+  "q19",
+  "q21",
+  "q23"
+ ]
+}

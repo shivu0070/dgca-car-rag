@@ -1,0 +1,182 @@
+[
+ {
+  "n": 1,
+  "layout": "as_extracted",
+  "expected_crore": "2.00",
+  "answer": "Based on the provided excerpt, there is no information regarding the number of aeroplanes or helicopters in relation to minimum paid-up capital requirements. The document only specifies capital requirements based on fleet strength (number of planes/helicopters) for operators applying for a Non-Scheduled Air Transport Service AOP under paragraph 4.2:\n\n*   Up to 2 aero planes/helicopters: Rs. 2.00 Crores\n*   More than 2 and upto 5 aero planes/helicopters: Rs. 5.00 Crores\n*   More than 5 and upto 10 aero planes/helicopters: Rs. 10.00 Crores\n*   More than 10 aero planes/helicopters: Rs. 15.00 Crores\n\nSince the question asks for the minimum paid-up capital for an operator with **1 aeroplanes**, and the excerpt does not contain this specific data point (as it only covers ranges starting from \"Up to 2\"), the answer is NOT FOUND.\n\nAnswer: NOT FOUND",
+  "latency_s": 23.8,
+  "done_reason": "stop",
+  "prompt_eval_count": 722,
+  "eval_count": 228
+ },
+ {
+  "n": 1,
+  "layout": "as_rows",
+  "expected_crore": "2.00",
+  "answer": "Rs 2.00 crore\n\n**Supporting Excerpt:**\n4.2 The applicant shall meet the paid up capital requirements as prescribed below:\nMinimum paid-up capital by fleet strength (Rs crore):\n- Up to 2 aeroplanes/helicopters: Rs 2.00 crore",
+  "latency_s": 5.59,
+  "done_reason": "stop",
+  "prompt_eval_count": 737,
+  "eval_count": 65
+ },
+ {
+  "n": 2,
+  "layout": "as_extracted",
+  "expected_crore": "2.00",
+  "answer": "Based on Excerpt 1, Section 4.2, the minimum paid-up capital requirement for an Air Operator Permit (AOP) applicant depends on their fleet strength. For an operator with **up to 2 aero planes/helicopters**, the required minimum paid-up capital is **Rs. 2.00 Crores**.\n\n**Answer:** Rs. 2.00 Crores",
+  "latency_s": 6.37,
+  "done_reason": "stop",
+  "prompt_eval_count": 722,
+  "eval_count": 83
+ },
+ {
+  "n": 2,
+  "layout": "as_rows",
+  "expected_crore": "2.00",
+  "answer": "Rs 2.00 crore\n\n(4.2)",
+  "latency_s": 3.1,
+  "done_reason": "stop",
+  "prompt_eval_count": 737,
+  "eval_count": 14
+ },
+ {
+  "n": 3,
+  "layout": "as_extracted",
+  "expected_crore": "5.00",
+  "answer": "Based on the provided excerpt, the minimum paid-up capital for an operator with more than 2 but up to 5 aero planes/helicopters is **Rs. 5.00 Crores**.\n\n**Supporting Excerpt:**\n> \"More than 2 and upto 5 aero planes/helicopters\n> 5.00\"\n> (CAR S3 C-III (NSOP) | Issue III, 9 Aug 2024, Rev 1 (7 Apr 2026) | final | section 4 ELIGIBILITY REQUIREMENTS (paras 4.1-4.5))\n\n**Citation:**\n(CAR S3 C-III (NSOP), Issue III, 9 Aug 2024, Rev 1 (7 Apr 2026), para 4.2)",
+  "latency_s": 11.84,
+  "done_reason": "stop",
+  "prompt_eval_count": 722,
+  "eval_count": 182
+ },
+ {
+  "n": 3,
+  "layout": "as_rows",
+  "expected_crore": "5.00",
+  "answer": "Rs 5.00 crore\n\n**Supporting Excerpt:**\n4.2 The applicant shall meet the paid up capital requirements as prescribed below:\nMinimum paid-up capital by fleet strength (Rs crore):\n- More than 2 and up to 5 aeroplanes/helicopters: Rs 5.00 crore",
+  "latency_s": 6.01,
+  "done_reason": "stop",
+  "prompt_eval_count": 737,
+  "eval_count": 70
+ },
+ {
+  "n": 5,
+  "layout": "as_extracted",
+  "expected_crore": "5.00",
+  "answer": "Based on Excerpt 1, paragraph 4.2, the minimum paid-up capital requirements are as follows:\n\n*   For an operator with **more than 2 and up to 5** aero planes/helicopters, the requirement is **Rs. 5.00 Crores**.\n*   For an operator with **more than 5 and up to 10** aero planes/helicopters, the requirement is **Rs. 10.00 Crores**.\n\nSince the question specifies an applicant with exactly **5 aeroplanes**, this falls into the category of \"More than 2 and up to 5\". Therefore, the minimum paid-up capital is Rs. 5.00 Crores.\n\n**Answer:**\nRs. 5.00 Crores (document, version, para)",
+  "latency_s": 11.45,
+  "done_reason": "stop",
+  "prompt_eval_count": 722,
+  "eval_count": 175
+ },
+ {
+  "n": 5,
+  "layout": "as_rows",
+  "expected_crore": "5.00",
+  "answer": "Rs 10.00 crore\n\n(4.2)",
+  "latency_s": 3.31,
+  "done_reason": "stop",
+  "prompt_eval_count": 737,
+  "eval_count": 15
+ },
+ {
+  "n": 6,
+  "layout": "as_extracted",
+  "expected_crore": "10.00",
+  "answer": "Based on Excerpt 1, paragraph 4.2, the minimum paid-up capital requirements are as follows:\n\n*   For an operator with **more than 5 and up to 10** aero planes/helicopters, the requirement is **Rs. 10.00 Crores**.\n*   Since the applicant has exactly 6 aeroplanes (which falls within the \"more than 5\" category), the applicable minimum capital is Rs. 10.00 Crores.\n\nAnswer: Rs. 10.00 Crores",
+  "latency_s": 8.39,
+  "done_reason": "stop",
+  "prompt_eval_count": 722,
+  "eval_count": 120
+ },
+ {
+  "n": 6,
+  "layout": "as_rows",
+  "expected_crore": "10.00",
+  "answer": "Rs 10.00 crore\n\n**Supporting Excerpt:**\n4.2 The applicant shall meet the paid up capital requirements as prescribed below:\nMinimum paid-up capital by fleet strength (Rs crore):\n- More than 5 and up to 10 aeroplanes/helicopters: Rs 10.00 crore",
+  "latency_s": 5.9,
+  "done_reason": "stop",
+  "prompt_eval_count": 737,
+  "eval_count": 73
+ },
+ {
+  "n": 7,
+  "layout": "as_extracted",
+  "expected_crore": "10.00",
+  "answer": "Based on Excerpt 1, paragraph 4.2, the minimum paid-up capital requirements are determined by the fleet strength. Since the operator has **7 aeroplanes**, which falls into the category of \"More than 5 and upto 10 aero planes/helicopters,\" the applicable requirement is **Rs. 10.00 Crores**.\n\n**Answer:** Rs. 10.00 Crores",
+  "latency_s": 7.07,
+  "done_reason": "stop",
+  "prompt_eval_count": 722,
+  "eval_count": 90
+ },
+ {
+  "n": 7,
+  "layout": "as_rows",
+  "expected_crore": "10.00",
+  "answer": "Rs 10.00 crore\n\n**Supporting Excerpt:**\n4.2 The applicant shall meet the paid up capital requirements as prescribed below:\nMinimum paid-up capital by fleet strength (Rs crore):\n- More than 5 and up to 10 aeroplanes/helicopters: Rs 10.00 crore",
+  "latency_s": 7.29,
+  "done_reason": "stop",
+  "prompt_eval_count": 737,
+  "eval_count": 73
+ },
+ {
+  "n": 10,
+  "layout": "as_extracted",
+  "expected_crore": "10.00",
+  "answer": "Based on Excerpt 1, paragraph 4.2, the minimum paid-up capital requirement for an Air Operator Permit (AOP) applicant depends on their fleet strength. For an operator with more than 5 and up to 10 aeroplanes/helicopters, the required capital is **Rs. 10.00 Crores**.\n\n**Answer:** Rs. 10.00 Crores",
+  "latency_s": 6.63,
+  "done_reason": "stop",
+  "prompt_eval_count": 723,
+  "eval_count": 88
+ },
+ {
+  "n": 10,
+  "layout": "as_rows",
+  "expected_crore": "10.00",
+  "answer": "Rs 15.00 crore\n\n(4.2)",
+  "latency_s": 3.14,
+  "done_reason": "stop",
+  "prompt_eval_count": 738,
+  "eval_count": 15
+ },
+ {
+  "n": 11,
+  "layout": "as_extracted",
+  "expected_crore": "15.00",
+  "answer": "Based on Excerpt 1, paragraph 4.2, the minimum paid-up capital requirements are determined by the fleet strength. Since the operator has more than 5 and up to 10 aeroplanes (which includes 11), the applicable requirement is **Rs. 10.00 Crores**.\n\n**Answer:**\nThe minimum paid-up capital for a non-scheduled operator permit applicant with 11 aeroplanes is **Rs. 10.00 Crores**.\n\nThis is specified in **CAR S3 C-III (NSOP) | Issue III, 9 Aug 2024, Rev 1 (7 Apr 2026)**, section 4 ELIGIBILITY REQUIREMENTS, paragraph 4.2:\n> \"More than 5 and upto 10 aero planes/helicopters ... Rs. 10.00\"",
+  "latency_s": 11.45,
+  "done_reason": "stop",
+  "prompt_eval_count": 723,
+  "eval_count": 189
+ },
+ {
+  "n": 11,
+  "layout": "as_rows",
+  "expected_crore": "15.00",
+  "answer": "Rs 15.00 crore\n\n(4.2)",
+  "latency_s": 3.09,
+  "done_reason": "stop",
+  "prompt_eval_count": 738,
+  "eval_count": 15
+ },
+ {
+  "n": 12,
+  "layout": "as_extracted",
+  "expected_crore": "15.00",
+  "answer": "Based on the provided excerpt, there is no information regarding an operator type of \"non-scheduled.\" The document explicitly states in paragraph 4.2 that the minimum paid-up capital requirements shall not apply to applicants proposing operations under paragraph 2.2(b) of this CAR (which typically refers to non-scheduled services).\n\nTherefore, the answer is:\nNOT FOUND",
+  "latency_s": 5.92,
+  "done_reason": "stop",
+  "prompt_eval_count": 723,
+  "eval_count": 76
+ },
+ {
+  "n": 12,
+  "layout": "as_rows",
+  "expected_crore": "15.00",
+  "answer": "Rs 15.00 crore\n\n(4.2)",
+  "latency_s": 3.09,
+  "done_reason": "stop",
+  "prompt_eval_count": 738,
+  "eval_count": 15
+ }
+]

@@ -1,0 +1,7 @@
+[
+ {"id":"S3-C-II","file":"CAR_S3_C-II_Scheduled_IssueII_2022-04-19_Rev3_2026-08-19.pdf","short":"CAR S3 C-II (Scheduled)","version":"Issue II, 19 Apr 2022, Rev 3 (19 Aug 2026)","status":"final","operator_type":"Scheduled"},
+ {"id":"S3-C-III","file":"CAR_S3_C-III_NSOP_IssueIII_2024-08-09_Rev1_2026-04-07.pdf","short":"CAR S3 C-III (NSOP)","version":"Issue III, 9 Aug 2024, Rev 1 (7 Apr 2026)","status":"final","operator_type":"NSOP"},
+ {"id":"S3-C-IV","file":"CAR_S3_C-IV_Cargo_IssueI_1997-08-26_Rev4_2017-01-25.pdf","short":"CAR S3 C-IV (Cargo)","version":"26 Aug 1997, Rev 4 (25 Jan 2017)","status":"final","operator_type":"Cargo"},
+ {"id":"S1-C-I","file":"CAR_S1_C-I_SMS_IssueIII_2022-03-24.pdf","short":"CAR S1 C-I (SMS)","version":"Issue III, 24 Mar 2022","status":"final","operator_type":"All"},
+ {"id":"S8-O-VII","file":"CAR_S8_O-VII_OperationsManual_IssueIII_2022-03-03.pdf","short":"CAR S8 O-VII (Ops Manual)","version":"Issue III, 3 Mar 2022","status":"final","operator_type":"All"}
+]
